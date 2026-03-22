@@ -1,0 +1,2 @@
+Test commit marker.
+Created to validate local git commit/push workflow.
