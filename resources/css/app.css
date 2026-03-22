@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure select text stays visible across themes/browsers */
+select,
+select option {
+    color: #0f172a;
+    background-color: #fff;
+}
+
+/* Ensure form fields are readable */
+input,
+textarea,
+select {
+    color: #0f172a;
+    background-color: #fff;
+}
+
+/* Dark mode theming */
+[data-theme="dark"] {
+    color-scheme: dark;
+}
+
+[data-theme="dark"] body {
+    background-color: #0b1220;
+    color: #e5e7eb;
+}
+
+[data-theme="dark"] .bg-white {
+    background-color: #0f172a !important;
+    color: #e5e7eb;
+}
+
+[data-theme="dark"] .bg-gray-100,
+[data-theme="dark"] .bg-slate-50,
+[data-theme="dark"] .bg-slate-100 {
+    background-color: #0f172a !important;
+    color: #e5e7eb;
+}
+
+[data-theme="dark"] .border-gray-100,
+[data-theme="dark"] .border-slate-100,
+[data-theme="dark"] .border-gray-200,
+[data-theme="dark"] .border-slate-200 {
+    border-color: #1f2937 !important;
+}
+
+[data-theme="dark"] .text-gray-800,
+[data-theme="dark"] .text-gray-900,
+[data-theme="dark"] .text-slate-700,
+[data-theme="dark"] .text-slate-800,
+[data-theme="dark"] .text-slate-900 {
+    color: #e5e7eb !important;
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select {
+    background-color: #0f172a;
+    color: #e5e7eb;
+    border-color: #1f2937;
+}
+
+[data-theme="dark"] a {
+    color: #93c5fd;
+}
+
+[data-theme="dark"] .shadow,
+[data-theme="dark"] .shadow-sm {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Table hover state adjustments for dark mode */
+[data-theme="dark"] tr.hover\\:bg-slate-50:hover {
+    background-color: rgba(255, 255, 255, 0.04) !important;
+}
